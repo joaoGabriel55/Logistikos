@@ -32,7 +32,7 @@ gem "bcrypt", "~> 3.1.7"
 
 # OAuth authentication
 gem "omniauth-google-oauth2", "~> 1.2"
-gem "omniauth-rails_csrf_protection", "~> 1.0"
+gem "omniauth-rails_csrf_protection", "~> 2.0"
 
 # PII data redaction from logs
 gem "logstop", "~> 0.4"
