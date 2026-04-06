@@ -22,7 +22,7 @@ gem "stimulus-rails"
 gem "jbuilder"
 
 # Inertia.js adapter for Rails
-gem "inertia_rails", "~> 3.1"
+gem "inertia_rails", "~> 3.20"
 
 # Vite integration for Rails
 gem "vite_rails", "~> 3.0"
