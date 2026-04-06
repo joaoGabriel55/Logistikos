@@ -191,7 +191,7 @@ GEM
     language_server-protocol (3.17.0.5)
     lint_roller (1.1.0)
     logger (1.7.0)
-    logstop (0.4.1)
+    logstop (1.0.0)
       logger
     loofah (2.25.1)
       crass (~> 1.0.2)
@@ -522,7 +522,7 @@ DEPENDENCIES
   inertia_rails (~> 3.1)
   jbuilder
   kamal
-  logstop (~> 0.4)
+  logstop (~> 1.0)
   omniauth-google-oauth2 (~> 1.2)
   omniauth-rails_csrf_protection (~> 1.0)
   pg (~> 1.5)
