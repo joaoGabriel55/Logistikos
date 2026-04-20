@@ -76,7 +76,7 @@ group :development, :test do
   # RSpec testing framework
   gem "rspec-rails", "~> 7.1"
   gem "factory_bot_rails", "~> 6.4"
-  gem "faker", "~> 3.5"
+  gem "faker", "~> 3.8"
 end
 
 group :development do
